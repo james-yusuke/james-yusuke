@@ -25,7 +25,7 @@ Welcome to my GitHub profile!
 
 - Contributor to Fiber (Go web framework)
 - Contributor to Nuclei (security scanner)
-- Member to Vlang (New Programming Language)
+- Member (The V Programming Language)
 ---
 
 Thanks for visiting 🚀
